@@ -1,0 +1,57 @@
+<!-- title: Contact | Quillhive -->
+<!-- desc: Start a project with Quillhive. Message us on WhatsApp at 0312 6592340 or email quillhivelabs@gmail.com. -->
+
+<section class="page-hero">
+  <svg class="hex-deco" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="#c9bd8f" stroke-width="2"><path d="M150 20l56 32v64l-56 32-56-32V52z"/><path d="M206 116l56 32v64l-56 32-56-32v-64z"/><path d="M94 116l56 32v64l-56 32-56-32v-64z" fill="#ece5cc"/></g></svg>
+  <div class="wrap">
+    <span class="eyebrow reveal">Contact</span>
+    <h1 class="reveal d1">Tell us what you're <span class="accent">building.</span></h1>
+    <p class="lead reveal d2">Message us directly, or fill in the form and send it through WhatsApp or email.</p>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap contact-grid">
+    <div class="channels">
+      <a class="channel wa reveal" href="https://wa.me/{{wa}}?text={{wa_text}}" target="_blank" rel="noopener">
+        <span class="ico">{{icon:wa}}</span><div><strong>WhatsApp</strong><span>0312 6592340</span></div><span class="arr">{{icon:arrow}}</span>
+      </a>
+      <a class="channel reveal d1" href="mailto:{{email}}">
+        <span class="ico">{{icon:mail}}</span><div><strong>Email</strong><span>{{email}}</span></div><span class="arr">{{icon:arrow}}</span>
+      </a>
+      <a class="channel reveal d2" href="{{ig}}" target="_blank" rel="noopener">
+        <span class="ico">{{icon:ig}}</span><div><strong>Instagram</strong><span>@quillhive_</span></div><span class="arr">{{icon:arrow}}</span>
+      </a>
+      <a class="channel reveal d3" href="{{fb}}" target="_blank" rel="noopener">
+        <span class="ico">{{icon:fb}}</span><div><strong>Facebook</strong><span>QuilHive</span></div><span class="arr">{{icon:arrow}}</span>
+      </a>
+    </div>
+
+    <form class="form reveal d1" id="project-form" novalidate>
+      <h3>Start a project</h3>
+      <div class="field-row">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-contact">Email or phone</label><input id="f-contact" name="contact" autocomplete="email"></div>
+      </div>
+      <div class="field"><label for="f-company">Business name (optional)</label><input id="f-company" name="company" autocomplete="organization"></div>
+      <fieldset class="field" style="border:0;padding:0;margin:0 0 18px">
+        <legend style="font-size:.86rem;font-weight:600;margin-bottom:8px">What do you need?</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="service" value="Website or app"><span>Website or app</span></label>
+          <label><input type="checkbox" name="service" value="AI automation"><span>AI automation</span></label>
+          <label><input type="checkbox" name="service" value="Branding and design"><span>Branding &amp; design</span></label>
+          <label><input type="checkbox" name="service" value="Social media and content"><span>Social media &amp; content</span></label>
+          <label><input type="checkbox" name="service" value="Meta Ads"><span>Meta Ads</span></label>
+          <label><input type="checkbox" name="service" value="Business support"><span>Business support</span></label>
+        </div>
+      </fieldset>
+      <div class="field"><label for="f-msg">Tell us about the project</label><textarea id="f-msg" name="message" required placeholder="What are you trying to build, and by when?"></textarea></div>
+      <p class="form-error" role="alert"></p>
+      <div class="form-actions">
+        <button class="btn btn-wa" type="submit">{{icon:wa}} Send on WhatsApp</button>
+        <button class="btn btn-line" type="button" data-send-email>{{icon:mail}} Send by email</button>
+      </div>
+      <p class="form-note">Both buttons open your own WhatsApp or email app with your message ready to send. Nothing is stored on this website.</p>
+    </form>
+  </div>
+</section>
